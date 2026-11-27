@@ -1,0 +1,11 @@
+# coisas de cada PC (posição da janela, log de erros)
+config.json
+erros.log
+__pycache__/
+*.pyc
+
+# o ajudante do controle é compilado na hora pelo instalar.bat, a partir do LeitorGameSir.cs
+controle_gamesir/*.exe
+
+# a DLL da GameSir não vai junto: é usada direto da pasta do GameSir Connect
+*.dll
